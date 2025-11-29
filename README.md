@@ -152,7 +152,7 @@ No requiere instalación ni configuración adicional.
 
 ---
 
-# 🧩 Características Implementadas
+#  Características Implementadas
 
 - ✔ CRUD completo de suscripciones  
 - ✔ Búsqueda y filtros  
@@ -162,7 +162,7 @@ No requiere instalación ni configuración adicional.
 - ✔ Gráfica mensual con Chart.js  
 ---
 
-# ✨ Autor
+# Autor
 
 **Yehudi Sanabria**
 ---
